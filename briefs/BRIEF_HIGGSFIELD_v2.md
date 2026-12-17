@@ -14,7 +14,7 @@
 | 3 | V2-T3: se quitó la "caja" y se separó *oler* → *hablar* | La caja no existía; oler y hablar a la vez no se puede actuar |
 | 4 | V4-T2: se quitó "silba" | No puede silbar y hablar en la misma toma |
 | 5 | V4-T3: *"¡con razón andas tan contenta!"* → **"¡Con razón no lo sueltas!"** | La versión anterior sugería un beneficio (ánimo/bienestar): riesgo con Meta/DIGESA |
-| 6 | V2-T2: la línea del lote queda **condicionada** (ver nota) | Solo se puede decir si el producto real trae sello y lote |
+| 6 | V2-T2: confirmado que el producto real trae sello y lote → se mantiene *"Sellado, señora, con su lote."* | Afirmación verificada |
 | 7 | Nueva sección **Etiqueta del frasco** | La IA deforma el texto de la etiqueta |
 | 8 | Nueva sección **Zona segura 9:16 / 4:5** | El recorte 4:5 pierde ~30 % de alto; Reels tapa el 20 % inferior |
 | 9 | Voces: se recomienda **voz aparte + lip-sync** como opción principal | El audio nativo de los modelos de video suele salir con acento mexicano o español |
@@ -103,12 +103,12 @@ Escenario: puerta de la casa, de día, moto estacionada afuera.
 | # | Imagen (prompt EN) | Acción del video | Lip-sync | Diálogo (ES) |
 |---|---|---|---|---|
 | 1 | Medium shot: Doña Chela at her open front door inspecting a sealed small WHITE bottle with BLACK label through a big magnifying glass, suspicious face; young delivery courier with black helmet waiting behind her with his motorcycle, mouth closed | Chela acerca la lupa al frasco | Only Chela speaks, courier silent | **Chela:** "A ver, joven. ¿Esto es original?" |
-| 2 | Medium two-shot at the door: the courier holds out the sealed WHITE bottle with BLACK label, pointing at the sealed cap, polite smile; Chela leans in with the magnifying glass, eyebrow raised, mouth closed | El motorizado señala el sello | Only the courier speaks, Chela silent | **Motorizado:** "Sellado, señora, con su lote." ⚠️ |
+| 2 | Medium two-shot at the door: the courier holds out the sealed WHITE bottle with BLACK label, pointing at the sealed cap, polite smile; Chela leans in with the magnifying glass, eyebrow raised, mouth closed | El motorizado señala el sello | Only the courier speaks, Chela silent | **Motorizado:** "Sellado, señora, con su lote." |
 | 3 | Medium shot: Chela holding the WHITE bottle with BLACK label close to her nose, squinting, very suspicious; courier behind, mouth closed | **0-1 s:** huele el frasco en silencio · **1 s en adelante:** baja el frasco y habla, entrecerrando los ojos | Only Chela speaks (after sniffing) | **Chela:** "¿Y por qué llegó tan rapidito?" |
 | 4 | Medium shot (waist up) of the courier at the door looking at camera, tired deadpan face, helmet on, holding his phone; Chela partly visible at the edge of frame, mouth closed | Suspira, mira a cámara | Only the courier speaks | **Motorizado:** "Señora… es la cuarta vez que me pregunta lo mismo." |
 | 5 | Medium shot: Chela at the door hugging the WHITE bottle with BLACK label to her chest, proud mischievous smile; courier shaking his head in the background, mouth closed | Sonríe pícara | Only Chela speaks, courier silent | **Chela:** "Y la cuarta vez que lo pido, pues." |
 
-> ⚠️ **Nota V2-T2:** usar *"Sellado, señora, con su lote."* **solo si el producto real trae sello de seguridad y número de lote visibles.** Si no, reemplazar por: **"Viene sellado, señora. Mírelo."**
+> ✅ **Nota V2-T2:** confirmado que el producto real trae sello de seguridad y número de lote. Si se quiere reforzar, en esta toma puede verse el lote impreso en el frasco (tomarlo de `frasco.jpg`).
 
 ### V4 · "La comadre" (~22 s) — prueba social / boca a boca
 Escenario: la cocina de día (igual a `chela_y_rosa_cocina.jpg`).
@@ -140,7 +140,6 @@ Escenario: la cocina de día (igual a `chela_y_rosa_cocina.jpg`).
 - [ ] Sin silencios mayores a ~0,4 s entre frases.
 - [ ] Sin cierre de WhatsApp, sin precios, sin "compra".
 - [ ] Sin promesas de salud, ni siquiera implícitas.
-- [ ] V2-T2: la línea del lote solo si el producto real tiene sello y lote.
 - [ ] Música con licencia, por debajo de la voz.
 - [ ] Caras, frasco y subtítulos dentro de la zona segura; el 4:5 no corta nada importante.
 - [ ] Duración 18-25 s. Exportado 9:16 y 4:5.
